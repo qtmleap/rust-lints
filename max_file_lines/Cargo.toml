@@ -1,0 +1,18 @@
+[package]
+name = "max_file_lines"
+description = "Warn when a Rust source file exceeds the configured line-count limit (default 400)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+dylint_linting = "6.7.0"
+serde = { version = "1.0", features = ["derive"] }
+
+[package.metadata.rust-analyzer]
+rustc_private = true
