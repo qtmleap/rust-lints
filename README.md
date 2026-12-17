@@ -24,7 +24,7 @@ libraries = [
 ]
 ```
 
-単一クレートの場合は `[package.metadata.dylint]` に記述します。
+単一クレートの場合も同様に `[workspace.metadata.dylint]` に記述します。
 
 ### 3. 実行
 
